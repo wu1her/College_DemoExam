@@ -29,6 +29,17 @@
 
 Проекты находятся в отдельных директориях. Они могут соответствовать разным вариантам заданий и быть на разных этапах готовности.
 
+## Проект StroyMateriali: диаграммы и документация
+
+Ниже — материалы проектирования учебной информационной системы магазина строительных материалов. Схема БД отражает структуру предметной области и связи таблиц; блок-схема — последовательность работы приложения и разграничение функций по ролям.
+
+| Схема базы данных | Алгоритм работы приложения |
+| --- | --- |
+| [![Диаграмма базы данных](StroyMateriali/docs/database-schema.png)](StroyMateriali/docs/database-schema.pdf) | [![Блок-схема приложения](StroyMateriali/docs/application-flowchart.png)](StroyMateriali/docs/application-flowchart.vsdx) |
+| [Открыть PDF](StroyMateriali/docs/database-schema.pdf) | [Скачать исходник Microsoft Visio](StroyMateriali/docs/application-flowchart.vsdx) |
+
+[Подробнее о проекте и документации](StroyMateriali/README.md).
+
 ## Технологии и инструменты
 
 - C# / .NET
